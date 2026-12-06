@@ -1,0 +1,525 @@
+.root {
+    -c-primary: #2563eb;
+    -c-primary-dark: #1d4ed8;
+    -c-primary-soft: #dbeafe;
+    -c-bg: #f1f5f9;
+    -c-card: #ffffff;
+    -c-text: #0f172a;
+    -c-muted: #64748b;
+    -c-border: #e2e8f0;
+    -c-success: #16a34a;
+    -c-danger: #dc2626;
+    -c-warn: #d97706;
+
+    -fx-font-family: "Segoe UI", "Helvetica Neue", "Noto Sans", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-accent: -c-primary;
+    -fx-focus-color: -c-primary;
+    -fx-faint-focus-color: transparent;
+    -fx-background-color: -c-bg;
+}
+
+.label {
+    -fx-text-fill: -c-text;
+}
+
+.muted {
+    -fx-text-fill: -c-muted;
+}
+
+/* ---------- Thẻ (card) ---------- */
+.card {
+    -fx-background-color: -c-card;
+    -fx-background-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.08), 14, 0.1, 0, 3);
+}
+
+.card-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.field-label {
+    -fx-text-fill: -c-muted;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.hint {
+    -fx-text-fill: -c-muted;
+    -fx-font-size: 11.5px;
+}
+
+/* ---------- Ô nhập liệu ---------- */
+.text-field, .password-field {
+    -fx-background-color: #f8fafc;
+    -fx-background-insets: 0;
+    -fx-background-radius: 8;
+    -fx-border-color: -c-border;
+    -fx-border-radius: 8;
+    -fx-padding: 9 12;
+    -fx-prompt-text-fill: #94a3b8;
+    -fx-text-fill: -c-text;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-background-color: white;
+    -fx-border-color: -c-primary;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.25), 8, 0.4, 0, 0);
+}
+
+.text-field:disabled, .password-field:disabled {
+    -fx-opacity: 0.75;
+    -fx-background-color: #eef2f7;
+}
+
+.combo-box {
+    -fx-background-color: #f8fafc;
+    -fx-background-insets: 0;
+    -fx-background-radius: 8;
+    -fx-border-color: -c-border;
+    -fx-border-radius: 8;
+    -fx-padding: 3 4;
+}
+
+.combo-box:focused, .combo-box:showing {
+    -fx-background-color: white;
+    -fx-border-color: -c-primary;
+}
+
+.combo-box:disabled {
+    -fx-opacity: 0.75;
+    -fx-background-color: #eef2f7;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.combo-box .arrow {
+    -fx-background-color: -c-muted;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: -c-text;
+    -fx-padding: 0 4;
+}
+
+.combo-box-popup > .list-view {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: -c-border;
+    -fx-border-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.18), 14, 0.1, 0, 4);
+}
+
+.combo-box-popup > .list-view .list-cell {
+    -fx-padding: 9 12;
+    -fx-background-color: white;
+    -fx-text-fill: -c-text;
+}
+
+.combo-box-popup > .list-view .list-cell:filled:hover,
+.combo-box-popup > .list-view .list-cell:filled:selected {
+    -fx-background-color: -c-primary-soft;
+    -fx-text-fill: -c-primary-dark;
+}
+
+/* ---------- Checkbox ---------- */
+.check-box {
+    -fx-text-fill: -c-muted;
+}
+
+.check-box .box {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-background-radius: 4;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 4;
+    -fx-padding: 3;
+}
+
+.check-box:selected .box {
+    -fx-background-color: -c-primary;
+    -fx-border-color: -c-primary;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+/* ---------- Nút bấm ---------- */
+.button {
+    -fx-background-color: #e2e8f0;
+    -fx-background-insets: 0;
+    -fx-background-radius: 8;
+    -fx-padding: 9 16;
+    -fx-font-weight: bold;
+    -fx-text-fill: -c-text;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #cbd5e1;
+}
+
+.button:pressed {
+    -fx-background-color: #b8c4d4;
+}
+
+.button:disabled {
+    -fx-opacity: 0.4;
+}
+
+.btn-primary {
+    -fx-background-color: -c-primary;
+    -fx-text-fill: white;
+}
+
+.btn-primary:hover {
+    -fx-background-color: -c-primary-dark;
+}
+
+.btn-primary:pressed {
+    -fx-background-color: #1e40af;
+}
+
+.btn-success {
+    -fx-background-color: -c-success;
+    -fx-text-fill: white;
+}
+
+.btn-success:hover {
+    -fx-background-color: #15803d;
+}
+
+.btn-outline {
+    -fx-background-color: white;
+    -fx-border-color: -c-primary;
+    -fx-border-radius: 8;
+    -fx-text-fill: -c-primary;
+}
+
+.btn-outline:hover {
+    -fx-background-color: -c-primary-soft;
+}
+
+.btn-danger {
+    -fx-background-color: #fee2e2;
+    -fx-text-fill: #b91c1c;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #fecaca;
+}
+
+.btn-ghost {
+    -fx-background-color: transparent;
+    -fx-text-fill: -c-muted;
+}
+
+.btn-ghost:hover {
+    -fx-background-color: #f1f5f9;
+    -fx-text-fill: -c-text;
+}
+
+.btn-header {
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+    -fx-text-fill: white;
+}
+
+.btn-header:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.32);
+}
+
+/* ---------- Badge ---------- */
+.badge {
+    -fx-padding: 3 9;
+    -fx-background-radius: 20;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.badge-paid    { -fx-background-color: #dcfce7; }
+.badge-paid    { -fx-text-fill: #166534; }
+.badge-unpaid  { -fx-background-color: #fef3c7; }
+.badge-unpaid  { -fx-text-fill: #92400e; }
+.badge-policy  { -fx-background-color: #ede9fe; }
+.badge-policy  { -fx-text-fill: #5b21b6; }
+.badge-regular { -fx-background-color: #e2e8f0; }
+.badge-regular { -fx-text-fill: #334155; }
+.badge-new     { -fx-background-color: #dbeafe; }
+.badge-new     { -fx-text-fill: #1d4ed8; }
+.badge-edit    { -fx-background-color: #fef3c7; }
+.badge-edit    { -fx-text-fill: #92400e; }
+
+/* ---------- Header ---------- */
+.app-header {
+    -fx-background-color: linear-gradient(to right, #1e3a8a, #2563eb);
+    -fx-padding: 14 22;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.25), 10, 0.1, 0, 2);
+}
+
+.app-title {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.app-subtitle {
+    -fx-text-fill: rgba(255, 255, 255, 0.75);
+    -fx-font-size: 12px;
+}
+
+.header-icon {
+    -fx-fill: white;
+}
+
+.user-chip {
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+    -fx-background-radius: 20;
+    -fx-padding: 7 14;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ---------- Thẻ thống kê ---------- */
+.stat-card {
+    -fx-padding: 14 18;
+}
+
+.stat-title {
+    -fx-text-fill: -c-muted;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.stat-value {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.stat-blue  { -fx-text-fill: -c-primary; }
+.stat-green { -fx-text-fill: -c-success; }
+.stat-amber { -fx-text-fill: -c-warn; }
+.stat-red   { -fx-text-fill: -c-danger; }
+
+/* ---------- Bảng ---------- */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+    -fx-table-cell-border-color: transparent;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 8 8 0 0;
+    -fx-border-color: transparent transparent -c-border transparent;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+    -fx-size: 40;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: -c-muted;
+    -fx-font-size: 11.5px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 12;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-border-color: transparent transparent #f1f5f9 transparent;
+    -fx-cell-size: 44;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #fbfcfe;
+}
+
+.table-row-cell:empty {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: -c-primary-soft;
+}
+
+.table-cell {
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 12;
+    -fx-text-fill: -c-text;
+    -fx-border-color: transparent;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: -c-muted;
+    -fx-font-size: 14px;
+}
+
+/* ---------- Thanh cuộn ---------- */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .track {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #cbd5e1;
+    -fx-background-insets: 2;
+    -fx-background-radius: 8;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #94a3b8;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+/* ---------- Thanh trạng thái ---------- */
+.status-bar {
+    -fx-background-color: white;
+    -fx-border-color: -c-border transparent transparent transparent;
+    -fx-padding: 9 22;
+    -fx-spacing: 8;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.status-dot {
+    -fx-min-width: 9;
+    -fx-min-height: 9;
+    -fx-max-width: 9;
+    -fx-max-height: 9;
+    -fx-background-radius: 9;
+}
+
+.status-dot-info  { -fx-background-color: #94a3b8; }
+.status-dot-ok    { -fx-background-color: -c-success; }
+.status-dot-error { -fx-background-color: -c-danger; }
+
+.status-info  { -fx-text-fill: -c-muted; }
+.status-ok    { -fx-text-fill: #15803d; }
+.status-error { -fx-text-fill: #b91c1c; }
+
+/* ---------- Màn hình đăng nhập ---------- */
+.login-root {
+    -fx-background-color: linear-gradient(to bottom right, #1e3a8a 0%, #2563eb 55%, #0ea5e9 100%);
+}
+
+.login-card {
+    -fx-background-color: white;
+    -fx-background-radius: 18;
+    -fx-padding: 34 34 26 34;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.40), 36, 0.2, 0, 14);
+}
+
+.logo-badge {
+    -fx-background-color: linear-gradient(to bottom right, #2563eb, #0ea5e9);
+    -fx-background-radius: 32;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.45), 14, 0.2, 0, 4);
+}
+
+.logo-icon {
+    -fx-fill: white;
+}
+
+.login-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.error-label {
+    -fx-background-color: #fee2e2;
+    -fx-background-radius: 8;
+    -fx-padding: 9 12;
+    -fx-text-fill: #b91c1c;
+    -fx-font-size: 12.5px;
+}
+
+.error-label .text {
+    -fx-fill: #b91c1c;
+}
+
+/* ---------- Hộp thoại ---------- */
+.dialog-pane {
+    -fx-background-color: white;
+}
+
+.dialog-pane > .content.label {
+    -fx-padding: 8 4 4 4;
+    -fx-font-size: 14px;
+}
+
+.dialog-pane > .button-bar > .container {
+    -fx-background-color: #f8fafc;
+    -fx-padding: 12;
+}
+
+.dialog-pane .graphic-container {
+    -fx-padding: 0;
+}
+
+.invoice-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.kv-key {
+    -fx-text-fill: -c-muted;
+}
+
+.kv-val {
+    -fx-font-weight: bold;
+}
+
+.invoice-total {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -c-primary;
+}
+
+.invoice-sep {
+    -fx-background-color: -c-border;
+    -fx-min-height: 1;
+    -fx-max-height: 1;
+}
+
+.qr-box {
+    -fx-background-color: white;
+    -fx-border-color: -c-border;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-padding: 14;
+}
+
+.mono {
+    -fx-font-family: "Consolas", "Monospaced";
+    -fx-font-size: 11.5px;
+}
